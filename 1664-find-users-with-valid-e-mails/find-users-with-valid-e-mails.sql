@@ -1,4 +1,8 @@
 # Write your MySQL query statement below
-select user_id,name,mail
+select user_id,
+name,
+mail
 from Users
-where regexp_like(mail,'^[a-zA-Z][a-zA-Z0-9._-]*@leetcode\\.com$','c')
+where regexp_like(
+    mail,'^[a-zA-Z][a-zA-Z0-9._-]*@leetcode\\.com$','c'
+    )
